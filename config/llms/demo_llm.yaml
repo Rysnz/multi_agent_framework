@@ -1,0 +1,11 @@
+# 示例 LLM 配置
+info:
+  name: 'demo_llm'
+  description: 'Demo LLM for testing'
+
+profile:
+  model_type: 'openai'
+  model_name: 'gpt-3.5-turbo'
+  temperature: 0.7
+  max_tokens: 2000
+  api_key: '${OPENAI_API_KEY}'

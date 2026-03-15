@@ -1,0 +1,148 @@
+
+============================================================
+时间: 2026-03-14 01:23:58
+路径: http://localhost:8000/api/agents/a6a504dd-8b13-44aa-b9d6-17f110acba10/execute
+方法: POST
+错误类型: OSError
+错误信息: [WinError 233] 管道的另一端上无任何进程。
+堆栈跟踪:
+Traceback (most recent call last):
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\cors.py", line 95, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\cors.py", line 153, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 130, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 116, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 670, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 324, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\G盘\demo\multi_agent_framework\backend\api\agents.py", line 225, in execute_agent
+    print(f"\n{'='*60}")
+OSError: [WinError 233] 管道的另一端上无任何进程。
+
+============================================================
+
+============================================================
+时间: 2026-03-14 01:24:09
+路径: http://localhost:8000/api/agents/a6a504dd-8b13-44aa-b9d6-17f110acba10/execute
+方法: POST
+错误类型: OSError
+错误信息: [WinError 233] 管道的另一端上无任何进程。
+堆栈跟踪:
+Traceback (most recent call last):
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\cors.py", line 95, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\cors.py", line 153, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 130, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 116, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 670, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 324, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\G盘\demo\multi_agent_framework\backend\api\agents.py", line 225, in execute_agent
+    print(f"\n{'='*60}")
+OSError: [WinError 233] 管道的另一端上无任何进程。
+
+============================================================
+
+============================================================
+时间: 2026-03-14 01:26:37
+路径: http://localhost:8000/api/agents/a6a504dd-8b13-44aa-b9d6-17f110acba10/execute
+方法: POST
+错误类型: OSError
+错误信息: [WinError 233] 管道的另一端上无任何进程。
+堆栈跟踪:
+Traceback (most recent call last):
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\cors.py", line 95, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\cors.py", line 153, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 130, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 116, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 670, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rysn\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\fastapi\routing.py", line 324, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\G盘\demo\multi_agent_framework\backend\api\agents.py", line 225, in execute_agent
+    支持真实的 LLM 调用：
+    ^^^^^^^^^^^^^^^
+OSError: [WinError 233] 管道的另一端上无任何进程。
+
+============================================================

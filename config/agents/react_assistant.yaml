@@ -1,0 +1,22 @@
+# ReAct Agent 配置示例
+# 参考 agentUniverse 配置格式
+
+info:
+  name: react_assistant
+  description: 基于 ReAct 模式的智能助手
+
+profile:
+  agent_type: react
+  llm_model:
+    name: openai_gpt4
+  tools:
+    - search
+    - calculator
+  prompt_template: |
+    You are a helpful assistant. Answer the user's question step by step.
+    
+    Question: {query}
+
+metadata:
+  version: 1.0.0
+  author: system

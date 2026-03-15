@@ -1,0 +1,12 @@
+[0315/004922.399:ERROR:gpu\command_buffer\service\gl_utils.cc:386] [.WebGL-0x504006e5500]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0315/011202.308:ERROR:gpu\command_buffer\service\gl_utils.cc:386] [.WebGL-0x79ec00bd1c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[0315/011809.110:INFO:third_party\blink\renderer\modules\peerconnection\peer_connection_dependency_factory.cc:916] Running WebRTC with a combined Network and Worker thread.
+[0315/011809.156:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.services.mozilla1.com., errorcode: -105
+[0315/011809.162:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1875180:0:1:0:host:Net[any:0.0.0.x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[0315/011809.163:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.services.mozilla1.com., errorcode: -105
+[0315/011809.172:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1875c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[0315/014526.958:INFO:third_party\blink\renderer\modules\peerconnection\peer_connection_dependency_factory.cc:916] Running WebRTC with a combined Network and Worker thread.
+[0315/014527.081:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.services.mozilla1.com., errorcode: -105
+[0315/014527.091:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.services.mozilla1.com., errorcode: -105
+[0315/014527.091:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1865500:0:1:0:host:Net[any:0.0.0.x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[0315/014527.091:WARNING:third_party\webrtc\p2p\base\stun_port.cc:470] Port[1864700:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1

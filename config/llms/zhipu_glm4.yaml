@@ -1,0 +1,17 @@
+# 智谱 LLM 配置示例
+# 参考 agentUniverse 配置格式
+
+info:
+  name: zhipu_glm4
+  description: 智谱 GLM-4 模型
+
+profile:
+  model_type: zhipu
+  model_name: glm-4
+  temperature: 0.7
+  max_tokens: 2000
+  api_key: ${ZHIPU_API_KEY}
+
+metadata:
+  version: 1.0.0
+  author: system

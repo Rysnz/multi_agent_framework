@@ -1,0 +1,19 @@
+# Simple Agent 配置示例
+# 参考 agentUniverse 配置格式
+
+info:
+  name: simple_assistant
+  description: 简单的智能助手
+
+profile:
+  agent_type: simple
+  llm_model:
+    name: openai_gpt4
+  prompt_template: |
+    请回答以下问题：
+    
+    {query}
+
+metadata:
+  version: 1.0.0
+  author: system

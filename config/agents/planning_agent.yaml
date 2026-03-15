@@ -1,0 +1,21 @@
+# PEER Planning Agent 配置示例
+# 参考 agentUniverse 配置格式
+
+info:
+  name: planning_agent
+  description: PEER 模式中的规划智能体
+
+profile:
+  agent_type: simple
+  llm_model:
+    name: openai_gpt4
+  prompt_template: |
+    你是一个规划智能体。你的任务是将复杂问题分解为更小的子问题。
+    
+    原始问题：{query}
+    
+    请将问题分解为 2-4 个可以独立回答的子问题。
+
+metadata:
+  version: 1.0.0
+  author: system

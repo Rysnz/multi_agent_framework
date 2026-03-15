@@ -1,0 +1,19 @@
+.logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.site-layout .site-layout-background {
+  background: #141414;
+}
+
+.ant-layout-sider {
+  background: #1f1f1f !important;
+}
+
+.ant-menu-dark {
+  background: transparent !important;
+}

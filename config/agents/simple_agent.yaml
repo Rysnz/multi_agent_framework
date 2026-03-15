@@ -1,0 +1,11 @@
+# 示例智能体配置
+info:
+  name: 'demo_simple_agent'
+  description: 'A simple agent for demonstration'
+
+profile:
+  agent_type: 'simple'
+  llm_model:
+    name: 'demo_llm'
+  tools: []
+  prompt_template: 'Please answer the following question: {query}'

@@ -1,0 +1,17 @@
+# 千问 LLM 配置示例
+# 参考 agentUniverse 配置格式
+
+info:
+  name: qwen_turbo
+  description: 阿里云千问 Turbo 模型
+
+profile:
+  model_type: qwen
+  model_name: qwen-turbo
+  temperature: 0.7
+  max_tokens: 2000
+  api_key: ${DASHSCOPE_API_KEY}
+
+metadata:
+  version: 1.0.0
+  author: system
